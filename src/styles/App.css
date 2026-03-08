@@ -1,0 +1,7 @@
+/* Reset App.css as it's not needed for this layout */
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}

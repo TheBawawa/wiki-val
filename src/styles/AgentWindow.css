@@ -1,0 +1,164 @@
+/* AgentWindow Styles */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 2rem;
+}
+
+@media (max-width: 768px) {
+  .modal-backdrop {
+    padding: 1rem;
+  }
+}
+
+.modal-window {
+  background: var(--valorant-white);
+  width: 100%;
+  max-width: 900px;
+  max-height: 90vh;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+  padding: 30px;
+  border-bottom: 2px solid #ff4655;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+}
+
+.modal-header h2 {
+  font-size: 2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.modal-body {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+.modal-portrait-container {
+  flex: 0 0 350px;
+  height: 450px;
+  background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+  border: 1px solid #ececec;
+  border-radius: 12px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.modal-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+}
+
+.agent-bg-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 150%;
+  height: 150%;
+  object-fit: contain;
+  opacity: 0.4;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.modal-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.modal-section h3 {
+  font-size: 0.9rem;
+  color: #888;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+  font-weight: 900;
+}
+
+.agent-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.abilities-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.ability-detail-box {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.ability-icon-small {
+  width: 40px;
+  height: 40px;
+  margin-right: 15px;
+  filter: brightness(0);
+}
+
+.ability-detail-name {
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .modal-header {
+    padding: 20px;
+  }
+  
+  .modal-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .modal-body {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .modal-portrait-container {
+    flex: 0 0 auto;
+    width: 100%;
+    height: 300px;
+  }
+
+  .abilities-row {
+    grid-template-columns: 1fr;
+  }
+}
